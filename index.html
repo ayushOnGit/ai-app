@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Study Planner</h1>
+    <p>Paste a syllabus, set your days and hours, and Gemini builds a day-by-day plan.</p>
+  </header>
+
+  <main>
+
+    <section class="form-panel">
+      <label for="apiKey">Gemini API Key</label>
+      <input id="apiKey" type="password" placeholder="AIza...">
+
+      <label for="syllabus">Syllabus</label>
+      <textarea id="syllabus" placeholder="Paste your topics here…">Unit 1: Data Structures - Arrays, Linked Lists, Stacks, Queues
+Unit 2: Trees - Binary Trees, BST, AVL, Heaps
+Unit 3: Graphs - BFS, DFS, Shortest Path, MST
+Unit 4: Sorting & Searching - Merge/Quick Sort, Binary Search
+Unit 5: Dynamic Programming - Memoization, Tabulation, Classic Problems
+Unit 6: Greedy Algorithms & Backtracking</textarea>
+
+      <div class="row">
+        <div>
+          <label for="totalDays">Study Days</label>
+          <input id="totalDays" type="number" min="1" max="60" value="6">
+        </div>
+        <div>
+          <label for="hoursPerDay">Hours / Day</label>
+          <input id="hoursPerDay" type="number" min="1" max="12" value="3">
+        </div>
+      </div>
+
+      <button id="generateBtn">Generate Schedule</button>
+      <p id="status"></p>
+    </section>
+
+    <section class="schedule-panel">
+      <div id="scheduleGrid">
+        <p class="empty">No schedule yet — fill in the form and click Generate.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
